@@ -55,6 +55,7 @@ github-explorer/
 ### Production Dependencies
 
 #### **React** (`^18.3.1`)
+
 - **Purpose**: Core JavaScript library for building user interfaces
 - **Usage**: Used throughout the application for component-based architecture, state management, and UI rendering
 - **Key Features Used**:
@@ -63,6 +64,7 @@ github-explorer/
   - Event handling
 
 #### **React DOM** (`^18.3.1`)
+
 - **Purpose**: React package for DOM rendering
 - **Usage**: Renders React components to the browser DOM
 - **Key Features Used**:
@@ -70,6 +72,7 @@ github-explorer/
   - Client-side rendering
 
 #### **Chart.js** (`^4.4.1`)
+
 - **Purpose**: Powerful charting library for data visualization
 - **Usage**: Provides the core charting functionality for repository analytics
 - **Key Features Used**:
@@ -78,6 +81,7 @@ github-explorer/
   - Chart configuration and customization
 
 #### **React-ChartJS-2** (`^5.2.0`)
+
 - **Purpose**: React wrapper for Chart.js
 - **Usage**: Enables easy integration of Chart.js charts into React components
 - **Key Features Used**:
@@ -88,6 +92,7 @@ github-explorer/
 ### Development Dependencies
 
 #### **Vite** (`^7.2.4`)
+
 - **Purpose**: Next-generation frontend build tool
 - **Usage**: Development server, build tooling, and hot module replacement
 - **Key Features Used**:
@@ -96,6 +101,7 @@ github-explorer/
   - ES module support
 
 #### **@vitejs/plugin-react** (`^4.2.1`)
+
 - **Purpose**: Vite plugin for React support
 - **Usage**: Enables JSX transformation and React Fast Refresh
 - **Key Features Used**:
@@ -103,6 +109,7 @@ github-explorer/
   - Hot module replacement for React components
 
 #### **Tailwind CSS** (`^3.4.18`)
+
 - **Purpose**: Utility-first CSS framework
 - **Usage**: Styling throughout the application
 - **Key Features Used**:
@@ -112,6 +119,7 @@ github-explorer/
   - Backdrop blur effects
 
 #### **PostCSS** (`^8.5.6`)
+
 - **Purpose**: CSS transformation tool
 - **Usage**: Processes Tailwind CSS and applies transformations
 - **Key Features Used**:
@@ -119,6 +127,7 @@ github-explorer/
   - Autoprefixer integration
 
 #### **Autoprefixer** (`^10.4.22`)
+
 - **Purpose**: Automatically adds vendor prefixes to CSS
 - **Usage**: Ensures cross-browser compatibility
 - **Key Features Used**:
@@ -128,6 +137,7 @@ github-explorer/
 ## 🧩 Components
 
 ### **App.jsx** (Main Application Component)
+
 - **Purpose**: Root component that manages application state and routing logic
 - **Key Responsibilities**:
   - Manages repository search state
@@ -146,6 +156,7 @@ github-explorer/
   - `hasSeenIntro`: Boolean to control intro page display
 
 ### **IntroPage.jsx** (Introduction/Welcome Page)
+
 - **Purpose**: First-time user introduction page
 - **Features**:
   - Welcome message and app title
@@ -156,6 +167,7 @@ github-explorer/
   - `onGetStarted`: Callback function when user clicks "Get Started"
 
 ### **SearchBar.jsx** (Search Input Component)
+
 - **Purpose**: Search input field with search button
 - **Features**:
   - Text input for repository search
@@ -167,6 +179,7 @@ github-explorer/
   - `onSearch`: Handler for search action
 
 ### **FilterSelect.jsx** (Filter Dropdown)
+
 - **Purpose**: Dropdown menu for filtering and sorting repositories
 - **Filter Options**:
   - Sort by stars (descending/ascending)
@@ -177,6 +190,7 @@ github-explorer/
   - `onChange`: Handler for filter changes
 
 ### **RepositoryCard.jsx** (Repository Display Card)
+
 - **Purpose**: Displays individual repository information
 - **Features**:
   - Repository name (clickable link to GitHub)
@@ -195,6 +209,7 @@ github-explorer/
   - `onUpdateNote`: Handler for note updates
 
 ### **RepositoryChart.jsx** (Analytics Charts)
+
 - **Purpose**: Displays repository statistics in chart format
 - **Features**:
   - Top 5 contributors bar chart
@@ -208,6 +223,7 @@ github-explorer/
   - Chart.js for rendering
 
 ### **BookmarkedRepos.jsx** (Bookmarks View)
+
 - **Purpose**: Displays all bookmarked repositories
 - **Features**:
   - Lists all saved repositories
@@ -220,6 +236,7 @@ github-explorer/
   - `onUpdateNote`: Handler for note updates
 
 ### **BookmarkButton.jsx** (Bookmark Toggle)
+
 - **Purpose**: Reusable bookmark toggle button
 - **Features**:
   - Visual indicator (⭐ when bookmarked, ☆ when not)
@@ -229,6 +246,7 @@ github-explorer/
   - `onClick`: Handler for click events
 
 ### **NoteModal.jsx** (Note Editor Modal)
+
 - **Purpose**: Modal dialog for editing repository notes
 - **Features**:
   - Textarea for note input
@@ -244,6 +262,7 @@ github-explorer/
 ## 🎣 Hooks
 
 ### **useLocalStorage.js** (LocalStorage Hook)
+
 - **Purpose**: Custom hook for managing localStorage with React state
 - **Features**:
   - Synchronizes state with localStorage
@@ -260,6 +279,7 @@ github-explorer/
   - Remembering intro page state
 
 ### **useGitHubStats.js** (GitHub Stats Hook)
+
 - **Purpose**: Custom hook for fetching repository statistics
 - **Features**:
   - Fetches contributor data
@@ -277,14 +297,16 @@ github-explorer/
 ## 🛠️ Utilities
 
 ### **api.js** (GitHub API Functions)
+
 - **Purpose**: Centralized GitHub API interaction functions
 - **Functions**:
 
 #### `searchRepositories(query, filter)`
+
 - **Purpose**: Searches GitHub repositories
 - **Parameters**:
   - `query`: Search query string
-  - `filter`: Filter/sort option (stars-desc, stars-asc, updated-desc, lang-*)
+  - `filter`: Filter/sort option (stars-desc, stars-asc, updated-desc, lang-\*)
 - **Returns**: Promise resolving to GitHub API search response
 - **Features**:
   - Constructs GitHub search query
@@ -293,6 +315,7 @@ github-explorer/
   - Minimum star filter (stars:>1)
 
 #### `getRepoStats(owner, repo)`
+
 - **Purpose**: Fetches detailed statistics for a repository
 - **Parameters**:
   - `owner`: Repository owner username
@@ -308,6 +331,7 @@ github-explorer/
 ## 🎨 Styling
 
 ### **index.css**
+
 - **Purpose**: Global styles and custom animations
 - **Features**:
   - Tailwind CSS directives
@@ -319,23 +343,27 @@ github-explorer/
 ## 🚀 Getting Started
 
 ### Prerequisites
+
 - Node.js (v16 or higher recommended)
 - npm or yarn package manager
 
 ### Installation
 
 1. Clone the repository:
+
 ```bash
 git clone https://github.com/arshadshaik037/github-repoexplorer.git
 cd github-repoexplorer
 ```
 
 2. Install dependencies:
+
 ```bash
 npm install
 ```
 
 3. Start the development server:
+
 ```bash
 npm run dev
 ```
@@ -359,32 +387,38 @@ npm run preview
 ## 📖 Usage
 
 ### First Time Users
+
 1. When you first open the app, you'll see the introduction page
 2. Click "Get Started" to enter the main application
 3. The intro page won't show again (stored in localStorage)
 
 ### Searching Repositories
+
 1. Enter a search query in the search bar (e.g., "react", "machine learning")
 2. Click "Search" or press Enter
 3. Results will appear below, sorted by the selected filter
 
 ### Filtering Results
+
 1. Use the filter dropdown to:
    - Sort by stars (most/least)
    - Sort by update date
    - Filter by programming language
 
 ### Viewing Analytics
+
 1. Click the 📊 button on any repository card
 2. View top contributors (bar chart)
 3. View issue distribution (doughnut chart)
 
 ### Bookmarking Repositories
+
 1. Click the ⭐ button on any repository card
 2. Bookmarked repositories are saved locally
 3. Access bookmarks via the "Bookmarks" tab
 
 ### Adding Notes
+
 1. Click the 📝 button on any repository card
 2. Enter your note in the modal
 3. Click "Save Note"
@@ -409,16 +443,19 @@ npm run preview
 ## 🎯 Key Features Explained
 
 ### Local Storage Persistence
+
 - Bookmarks and notes persist across browser sessions
 - Uses the `useLocalStorage` hook for seamless state management
 - Data is stored as JSON in browser localStorage
 
 ### Responsive Design
+
 - Mobile-first approach with Tailwind CSS
 - Responsive breakpoints for different screen sizes
 - Touch-friendly interface elements
 
 ### Performance Optimizations
+
 - Parallel API requests using Promise.all
 - Limited results display (top 10 repositories)
 - Efficient state management with React hooks
