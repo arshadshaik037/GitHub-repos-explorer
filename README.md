@@ -2,6 +2,8 @@
 
 A modern, feature-rich web application for discovering, analyzing, and organizing GitHub repositories. Built with React and powered by the GitHub API, this application provides an intuitive interface for exploring repositories with advanced search, analytics, and bookmarking capabilities.
 
+This allows you to explore GitHub repos according to the language, stars and update time and helps you to bookmark it and show some stats about the repo.
+
 ## 🚀 Features
 
 - **🔍 Smart Search**: Search through millions of GitHub repositories with powerful filtering options
@@ -324,8 +326,8 @@ github-explorer/
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
-cd github-explorer
+git clone https://github.com/arshadshaik037/github-repoexplorer.git
+cd github-repoexplorer
 ```
 
 2. Install dependencies:
@@ -432,4 +434,3 @@ npm run preview
 ---
 
 Built with ❤️ using React and the GitHub API
-
