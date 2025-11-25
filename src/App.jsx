@@ -4,6 +4,7 @@ import FilterSelect from "./components/FilterSelect";
 import RepositoryCard from "./components/RepositoryCard";
 import BookmarkedRepos from "./components/BookmarkedRepos";
 import IntroPage from "./components/IntroPage";
+import DarkVeil from "./components/DarkVeil";
 import { searchRepositories } from "./utils/api";
 import { useLocalStorage } from "./hooks/useLocalStorage";
 
@@ -15,7 +16,10 @@ export default function App() {
   const [bookmarks, setBookmarks] = useLocalStorage("bookmarks", []);
   const [notes, setNotes] = useLocalStorage("notes", {});
   const [showBookmarks, setShowBookmarks] = useState(false);
-  const [hasSeenIntro, setHasSeenIntro] = useLocalStorage("hasSeenIntro", false);
+  const [hasSeenIntro, setHasSeenIntro] = useLocalStorage(
+    "hasSeenIntro",
+    false
+  );
 
   useEffect(() => {
     fetchRepos();
@@ -53,9 +57,17 @@ export default function App() {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 text-white">
+    <div className="min-h-screen text-white relative">
+      {/* DarkVeil Background */}
+      <div className="fixed inset-0 w-screen h-screen" style={{ zIndex: 0 }}>
+        <DarkVeil />
+      </div>
+
       {/* Floating Orbs */}
-      <div className="fixed inset-0 overflow-hidden pointer-events-none">
+      <div
+        className="fixed inset-0 overflow-hidden pointer-events-none"
+        style={{ zIndex: 1 }}
+      >
         <div className="absolute top-20 left-20 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl animate-float" />
         <div
           className="absolute bottom-20 right-20 w-80 h-80 bg-purple-500/10 rounded-full blur-3xl animate-float"
